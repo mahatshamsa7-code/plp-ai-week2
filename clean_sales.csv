@@ -1,0 +1,15 @@
+date,product,price,quantity,payment,total,day
+2026-03-01,Sugar,150,3.0,M-Pesa,450.0,Sunday
+2026-03-01,Milk,60,10.0,Cash,600.0,Sunday
+2026-03-02,Bread,65,6.0,M-Pesa,390.0,Monday
+2026-03-02,Sugar,150,2.0,Cash,300.0,Monday
+2026-03-03,Milk,60,8.0,M-Pesa,480.0,Tuesday
+2026-03-03,Unga,210,4.0,Cash,840.0,Tuesday
+2026-03-03,Bread,65,6.0,M-Pesa,390.0,Tuesday
+2026-03-04,Unga,210,5.0,Cash,1050.0,Wednesday
+2026-03-05,Milk,60,10.0,M-Pesa,600.0,Thursday
+2026-03-05,Bread,65,1.0,Cash,65.0,Thursday
+2026-03-06,Sugar,150,7.0,M-Pesa,1050.0,Friday
+2026-03-06,Milk,60,7.0,M-Pesa,420.0,Friday
+2026-03-06,Unga,210,4.0,Cash,840.0,Friday
+2026-03-06,Bread,65,6.0,M-Pesa,390.0,Friday
